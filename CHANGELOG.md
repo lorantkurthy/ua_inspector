@@ -5,6 +5,9 @@
 - Backwards incompatible changes
     - Minimum required Elixir version is now `~> 1.17`
 
+- Enhancements
+    - `hackney` dependency now allows 4.x (was `~> 1.0`); the downloader adapter supports both 1.x and 4.x response shapes
+
 ## v3.12.0 (2026-02-21)
 
 - Enhancements
